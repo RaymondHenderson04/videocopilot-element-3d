@@ -69,3 +69,4 @@ Raise the render quality setting in the plugin's Render options and match the sc
 Element 3D is a commercial plugin by Video Copilot, and all trademarks belong to their respective owners. This page is an independent quick-start reference and is not affiliated with or endorsed by Video Copilot.
 
 <!-- m:8af14f8a9d -->
+
